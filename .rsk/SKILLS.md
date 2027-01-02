@@ -2,7 +2,7 @@
 
 # Pinned skills
 
-## token-economy v1.2.0
+## token-economy v1.3.1
 
 Spend tokens where they buy accuracy. Cut what persists (context, cache, always-loaded instructions) before what is said.
 
